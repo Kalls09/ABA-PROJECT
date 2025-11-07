@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-1^vf!fu@%9ymm3zd_2no+v0iw&8fxgdd_@ypt_q8&fy+1cuejo
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["127.0.0.1", "localhost", "10.46.24.52"]
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'  # se BASE_DIR for Path; ou os.path.join(BASE_DIR, 'media')
